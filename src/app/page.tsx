@@ -74,7 +74,7 @@ export default function Home() {
 
   return (
     <main className="premium-main">
-      <div className="premium-announcement"><span>Envios a toda Colombia</span><b>Pago contraentrega</b></div>
+      <div className="premium-announcement"><span>Envios a toda Colombia</span><b>Oferta disponible por tiempo limitado</b></div>
 
       <nav className="premium-nav">
         <a className="premium-brand" href="#top" aria-label="777 STORE inicio"><span>777</span><b>STORE</b></a>
