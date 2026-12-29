@@ -97,23 +97,23 @@ export default function Home() {
 
       <header className="hero shell" id="producto">
         <div className="hero-gallery">
-          <div className="hero-tag"><span /> PEINADO DE SALÓN EN MINUTOS</div>
+          <div className="hero-tag"><span /> PEINADO RÁPIDO Y SENCILLO</div>
           <img src={product.image} alt="Cepillo alisador iónico para cabello" />
-          <div className="gallery-badge"><b>5</b><span>pasos<br />reales</span></div>
+          <div className="gallery-badge"><b>1</b><span>cepillo<br />práctico</span></div>
           <div className="stock-badge"><span /> disponible hoy</div>
         </div>
 
         <div className="hero-copy">
-          <div className="eyebrow"><BadgeCheck size={16} /> Belleza inteligente</div>
-          <h1>Alisado <em>iónico.</em></h1>
-          <p className="hero-description">Desenreda, alisa y aporta brillo sin pasar media hora frente al espejo. Un cepillo práctico para lucir cabello cuidado todos los días.</p>
+          <div className="eyebrow"><BadgeCheck size={16} /> Belleza para todos los días</div>
+          <h1>Cabello liso,<br /><em>sin complicarte.</em></h1>
+          <p className="hero-description">Peina y alisa tu cabello con una sola herramienta. Fácil de usar, cómoda de sostener y lista para tu rutina diaria.</p>
 
-          <div className="rating"><div>{[1,2,3,4,5].map((star) => <Star key={star} />)}</div><b>4.8</b><span>compradores satisfechos</span></div>
+          <div className="rating"><div><Check /><Check /><Check /></div><b>Disponible</b><span>para envío nacional</span></div>
 
           <div className="price-block">
             <strong>{formatCOP(product.price)}</strong>
             <small>{formatCOP(product.oldPrice)}</small>
-            <span>Ahorra 12%</span>
+            <span>Oferta especial</span>
           </div>
 
           <div className="quantity-row">
@@ -136,7 +136,7 @@ export default function Home() {
         </div>
       </header>
 
-      <section className="ticker" aria-label="Beneficios"><div><Truck /> CONTRAENTREGA</div><i /><div><ShieldCheck /> COMPRA SEGURA</div><i /><div><BadgeCheck /> ENVÍO NACIONAL</div><i /><div><Star /> CALIDAD PROBADA</div></section>
+      <section className="ticker" aria-label="Beneficios"><div><Truck /> CONTRAENTREGA</div><i /><div><ShieldCheck /> COMPRA SEGURA</div><i /><div><BadgeCheck /> ENVÍO NACIONAL</div><i /><div><Check /> CONFIRMAMOS ANTES</div></section>
 
       <section className="features-section shell" id="como-funciona">
         <div className="section-title"><span>¿POR QUÉ ESTE CEPILLO?</span><h2>Resultado rápido y cuidado.</h2></div>
@@ -155,7 +155,7 @@ export default function Home() {
             <p>Paga únicamente cuando recibas el producto en tu dirección.</p>
             <div className="checkout-benefits">
               <span><Check /> Confirmación por WhatsApp</span>
-              <span><Check /> Información enviada directamente a Dropi</span>
+              <span><Check /> Pedido preparado antes del envío</span>
               <span><Check /> Seguimiento disponible al despachar</span>
             </div>
           </div>

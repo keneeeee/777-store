@@ -16,19 +16,19 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    id: 2123218,
+    id: 2230143,
     name: "Cepillo Alisador Iónico Para Cabello",
-    shortName: "Alisado rápido con tecnología iónica",
+    shortName: "Cepillo alisador iónico",
     category: "Belleza",
-    price: 69900,
-    oldPrice: 79900,
-    badge: "Más vendido",
+    price: 36000,
+    oldPrice: 45900,
+    badge: "Oferta especial",
     accent: "pink",
-    description: "Alisa, desenreda y da brillo a tu cabello desde la raíz hasta las puntas con una sola herramienta ligera y fácil de usar.",
-    features: ["Tecnología iónica", "Calentamiento rápido", "Puntas suavizadas"],
-    drops: ["Alisado diario", "Cabello sin frizz", "Resultado de salón"],
-    image: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2123218/a8ea5b65-ed18-47e4-a283-7af5b1629285.png",
-    stock: 1077,
+    description: "Un cepillo sencillo para peinar, alisar y quitar el frizz mientras te arreglas. Diseño práctico para el uso diario.",
+    features: ["Cabello más liso", "Diseño práctico", "Uso sencillo"],
+    drops: ["Alisado diario", "Cabello sin frizz", "Estilo rápido"],
+    image: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2230143/8822ade1-d7a6-43dc-b45e-ffcd42276d30.png",
+    stock: 210,
   },
 ];
 
