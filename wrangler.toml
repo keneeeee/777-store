@@ -1,0 +1,6 @@
+name = "777store"
+compatibility_date = "2026-12-29"
+pages_build_output_dir = "out"
+
+[vars]
+WHATSAPP_PHONE = "573148388675"

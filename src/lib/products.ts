@@ -10,47 +10,25 @@ export type Product = {
   description: string;
   features: string[];
   drops: string[];
+  image: string;
+  stock: number;
 };
 
 export const products: Product[] = [
   {
-    id: 1,
-    name: "ProyectaGo Mini",
-    shortName: "Mini proyectora",
-    category: "Entretenimiento",
-    price: 289900,
-    oldPrice: 389900,
+    id: 2123218,
+    name: "Cepillo Alisador Iónico Para Cabello",
+    shortName: "Alisado rápido con tecnología iónica",
+    category: "Belleza",
+    price: 69900,
+    oldPrice: 79900,
     badge: "Más vendido",
-    accent: "cyan",
-    description: "Convierte cualquier pared en tu sala de cine personal con una imagen nítida y conexión inalámbrica.",
-    features: ["Full HD", "Wi-Fi", "Altavoz integrado"],
-    drops: ["Cine portátil", "Contenido de entretenimiento", "Streaming"],
-  },
-  {
-    id: 2,
-    name: "AuraPods Max",
-    shortName: "Audífonos de conducción",
-    category: "Audio",
-    price: 219900,
-    oldPrice: 299900,
-    badge: "Nuevo",
-    accent: "violet",
-    description: "Escucha tus entrenamientos sin perder conciencia del entorno con audio abierto y diseño ultraligero.",
-    features: ["8 h de batería", "IPX5", "Bluetooth 5.3"],
-    drops: ["Running", "Oficina", "Ejercicio seguro"],
-  },
-  {
-    id: 3,
-    name: "Magnetix 5 en 1",
-    shortName: "Cargador magnético",
-    category: "Movilidad",
-    price: 179900,
-    oldPrice: 249900,
-    badge: "Oferta limitada",
-    accent: "lime",
-    description: "Una estación plegable para cargar celular, reloj y audífonos mientras reduces el desorden.",
-    features: ["Carga 15W", "Plegable", "3 dispositivos"],
-    drops: ["Viajes", "Setup limpio", "Tecnología diaria"],
+    accent: "pink",
+    description: "Alisa, desenreda y da brillo a tu cabello desde la raíz hasta las puntas con una sola herramienta ligera y fácil de usar.",
+    features: ["Tecnología iónica", "Calentamiento rápido", "Puntas suavizadas"],
+    drops: ["Alisado diario", "Cabello sin frizz", "Resultado de salón"],
+    image: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2123218/a8ea5b65-ed18-47e4-a283-7af5b1629285.png",
+    stock: 1077,
   },
 ];
 
